@@ -1,18 +1,20 @@
 
+
 // ==UserScript==
 // @name         HorizonView - Leantime Task Links
-// @namespace    https://github.com/NextHorizonView/leantime-github-task-links
-// @version      1.2.0
+// @namespace    https://github.com/Charis-Fernandes/leantime-github-task-links
+// @version      1.2.1
 // @description  Automatically links GitHub commit IDs to Leantime tickets.
 // @author       HorizonView
-// @homepageURL  https://github.com/NextHorizonView/leantime-github-task-links
-// @supportURL   https://github.com/NextHorizonView/leantime-github-task-links/issues
-// @updateURL    https://raw.githubusercontent.com/NextHorizonView/leantime-github-task-links/main/leantime-links.user.js
-// @downloadURL  https://raw.githubusercontent.com/NextHorizonView/leantime-github-task-links/main/leantime-links.user.js
+// @homepageURL  https://github.com/Charis-Fernandes/leantime-github-task-links
+// @supportURL   https://github.com/Charis-Fernandes/leantime-github-task-links/issues
+// @updateURL    https://raw.githubusercontent.com/Charis-Fernandes/leantime-github-task-links/main/leantime-links.user.js
+// @downloadURL  https://raw.githubusercontent.com/Charis-Fernandes/leantime-github-task-links/main/leantime-links.user.js
 // @match        https://github.com/NextHorizonView/hvcrm/*
 // @run-at       document-idle
 // @grant        none
 // ==/UserScript==
+
 
 
 (() => {
